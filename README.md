@@ -9,5 +9,5 @@
 </p>
 
 <p align="center">
-  🚧 <i>Bannière prochainement…</i>
+  <img src="prochainement.svg" width="100%" alt="Prochainement : nouvelle bannière en préparation">
 </p>
