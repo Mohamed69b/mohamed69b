@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="montagne.gif" width="100%" alt="Montagne en ASCII art avec le drapeau de l'Algérie qui flotte au sommet">
+</p>
+
 ## Hi there 👋
 
 <!--
