@@ -2,19 +2,12 @@
   <img src="montagne.gif" width="100%" alt="Montagne en ASCII art avec le drapeau de l'Algérie qui flotte au sommet">
 </p>
 
-## Hi there 👋
+<h2 align="center">Bonjour, moi c'est Mohamed 👋</h2>
 
-<!--
-**Mohamed69b/mohamed69b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Étudiant en <b>BTS SIO SISR</b>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  🚧 <i>Bannière prochainement…</i>
+</p>
